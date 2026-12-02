@@ -13,7 +13,7 @@ Berserk Collects began as a working collectibles business. The software came out
 - **Tabletop Brawl** and **Card AR**: playable browser prototypes, designed and built in-house.
 - **Alpha Rain**: a working computer designed and built in-house from NAND gates upward, through its own assembler to a small neural network running on the machine. Its founding record was red-teamed claim by claim, and every correction stands in the open.
 
-Behind the software sits an operating business selling across Whatnot, eBay, and Fanatics Collect. It is the first customer and the test bed for everything we ship. If a tool cannot survive our own business, it does not go to a customer.
+Behind the software sits a real business, run day to day by the same people who build the tools. It is our first customer and our honest critic. Everything we make has to earn its place in a working operation, with real customers and real money on the line, before it is offered to anyone else. If it cannot survive our own shop floor, it does not ship.
 
 ## How we build
 
