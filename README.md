@@ -8,9 +8,9 @@ Berserk Collects began as a working collectibles business. The software came out
 
 ## Live work
 
-- **[TrueComp](https://truecomp.pages.dev)**: real-time sold-comp market values overlaid on live selling streams. Every figure carries its source. When no comp exists, TrueComp prints NO COMP ON FILE rather than an invented number.
+- **TrueComp**: real-time sold-comp market values overlaid on live selling streams. Every figure carries its source. When no comp exists, TrueComp prints NO COMP ON FILE rather than an invented number.
 - **[berserkcollects.com](https://berserkcollects.com)**: the company site, home to our card inventory and a plant storefront.
-- **[Tabletop Brawl](https://tabletop-brawl.pages.dev)** and **[Card AR](https://card-ar-2hj.pages.dev)**: playable browser prototypes, designed and built in-house.
+- **Tabletop Brawl** and **Card AR**: playable browser prototypes, designed and built in-house.
 - **Alpha Rain**: a working computer designed and built in-house from NAND gates upward, through its own assembler to a small neural network running on the machine. Its founding record was red-teamed claim by claim, and every correction stands in the open.
 
 Behind the software sits an operating business selling across Whatnot, eBay, and Fanatics Collect. It is the first customer and the test bed for everything we ship. If a tool cannot survive our own business, it does not go to a customer.
