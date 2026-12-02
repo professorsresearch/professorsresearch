@@ -9,7 +9,7 @@ Berserk Collects began as a working collectibles business. The software came out
 ## Live work
 
 - **TrueComp**: real-time sold-comp market values overlaid on live selling streams. Every figure carries its source. When no comp exists, TrueComp prints NO COMP ON FILE rather than an invented number.
-- **[berserkcollects.com](https://berserkcollects.com)**: the company site, home to our card inventory and a plant storefront.
+- **[berserkcollects.com](https://berserkcollects.com)**: the company site, home to our card inventory.
 - **Tabletop Brawl** and **Card AR**: playable browser prototypes, designed and built in-house.
 - **Alpha Rain**: a working computer designed and built in-house from NAND gates upward, through its own assembler to a small neural network running on the machine. Built as an engineering exercise, and it informs how we approach low-level work in our own tools.
 
