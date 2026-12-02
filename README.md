@@ -17,7 +17,7 @@ Behind the software sits an operating business selling across Whatnot, eBay, and
 
 ## How we build
 
-Local first, on hardware we own. Inference runs in-house, including on an NVIDIA RTX 3080, and our bench holds every machine we own, current and older alike. The older machines remain in productive service rather than sitting idle. Where a machine is slow, we accept the pace; forward motion, however measured, is what we ask of it.
+Local first, on hardware we own. Inference runs in-house, and our bench holds every machine we own, current and older alike. The older machines remain in productive service rather than sitting idle. Where a machine is slow, we accept the pace; forward motion, however measured, is what we ask of it.
 
 The budget is zero, and we treat that as a design constraint rather than a limitation. Free and open tooling, chosen carefully, does the work that enterprise budgets usually buy. A growing local AI program ties it together.
 
