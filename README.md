@@ -27,6 +27,6 @@ Software and AI tools for collectors, sellers, and small businesses: people who 
 
 ## Contact
 
-- Email: christianfernandez@berserkcollects.com
+- Email: research@berserkcollects.com
 - Web: [berserkcollects.com](https://berserkcollects.com)
 - GitHub: [@professorsresearch](https://github.com/professorsresearch)
