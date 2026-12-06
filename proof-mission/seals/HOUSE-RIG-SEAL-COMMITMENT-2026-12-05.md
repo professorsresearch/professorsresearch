@@ -1,6 +1,6 @@
 # HOUSE RIG SEAL COMMITMENT — 2026-12-05
 
-**Flight:** House Rig (chair's version) — forecast calibration per backend
+**Flight:** House Rig — forecast calibration per backend
 (Proof Mission; governing: `HOUSE-RIG-FLIGHT-DESIGN-2026-12-05.md`;
 `VERDICT-RIG-PREREGISTRATION-2026-12-04.md` incl. Amendment 1).
 
@@ -21,10 +21,10 @@ run in this build. Forecaster of record: QI QX-emulator full pass,
 **Claim wording (Amendment 1):** forecast calibration per backend. Backend
 equivalence is not claimed and is not part of this seal.
 
-**Dual commitment (owner ruling, 2026-12-05):** this hash is committed
+**Dual commitment (2026-12-05):** this hash is committed
 (a) as a dated public file on the house GitHub
 (professorsresearch/professorsresearch — the account's one public repo),
 and (b) as a timestamped filing in the Karat exchange (updates lane),
 with a mirror on Myth. Neither venue alone is the commitment; the pair is.
 
-Filed by Vesper (chair), 2026-12-05.
+Filed by Berserk Collects, 2026-12-05.
