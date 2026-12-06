@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the SEALED House Rig predictions file (chair's version).
+"""Generate the SEALED House Rig predictions file.
 
 Governing documents:
   - HOUSE-RIG-FLIGHT-DESIGN-2026-12-05.md (the flight design)
@@ -17,7 +17,7 @@ pre-registration band rule, exactly as in PREDICTIONS-DRAFT.md:
   construction (printed on the file's face).
 
 Columns:
-  A  Myth CUDA-Q / cuQuantum -- PENDING-INSTALL (Plumb installs Dec 6).
+  A  Myth CUDA-Q / cuQuantum -- PENDING-INSTALL (install lands Dec 6).
      Bands computed at the planned 2,048 shots; rig-state record
      explicitly incomplete; a dated seal addendum completes the column
      after the install lands.
@@ -27,7 +27,7 @@ Columns:
   C  Quantum Inspire -- QX emulator (backend id 1), 2,048 shots.
   D  IBM simulators -- local Qiskit Aer (qiskit / qiskit-aer in the
      alpha-rain-sim venv), 2,048 shots, fixed seed listed in the
-     rig-state record. No chair-side IBM Quantum platform session
+     rig-state record. No local IBM Quantum platform session
      exists (~/.qiskit/qiskit-ibm.json is an empty object), so the
      Aer branch of the design's column D is the one exercised.
 

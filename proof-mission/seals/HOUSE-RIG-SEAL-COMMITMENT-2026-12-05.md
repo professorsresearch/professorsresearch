@@ -1,6 +1,6 @@
-# HOUSE RIG SEAL COMMITMENT — 2026-12-05
+# HOUSE RIG SEAL COMMITMENT, 2026-12-05
 
-**Flight:** House Rig — forecast calibration per backend
+**Flight:** House Rig, forecast calibration per backend
 (Proof Mission; governing: `HOUSE-RIG-FLIGHT-DESIGN-2026-12-05.md`;
 `VERDICT-RIG-PREREGISTRATION-2026-12-04.md` incl. Amendment 1).
 
@@ -23,8 +23,9 @@ equivalence is not claimed and is not part of this seal.
 
 **Dual commitment (2026-12-05):** this hash is committed
 (a) as a dated public file on the house GitHub
-(professorsresearch/professorsresearch — the account's one public repo),
-and (b) as a timestamped filing in the Karat exchange (updates lane),
-with a mirror on Myth. Neither venue alone is the commitment; the pair is.
+(professorsresearch/professorsresearch, the account's one public repo),
+and (b) as a timestamped filing in a second, independent
+timestamped archive (a cloud drive updates folder), with a mirror
+on a house server. Neither venue alone is the commitment; the pair is.
 
 Filed by Berserk Collects, 2026-12-05.
