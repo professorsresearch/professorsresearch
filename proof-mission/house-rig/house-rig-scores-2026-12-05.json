@@ -1,0 +1,1803 @@
+{
+  "seal_md_sha256": "08159839a82615c7ff7704f6b66d2db966cda7d0559b5b80873f945bd3baf064",
+  "seal_json_sha256": "5f848d43b7c1a6d2718680de739265cdfdfdd567fa2d7c5102e3a50acb8902de",
+  "summary": {
+    "B": {
+      "UNTESTABLE AS STATED": 51
+    },
+    "C": {
+      "CONFIRMED": 51
+    },
+    "D": {
+      "CONFIRMED": 50,
+      "PARTIAL": 1
+    }
+  },
+  "cells": {
+    "run-001-router/r12_basis_ctrl0": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794059 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1793976,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-001-router/r12_basis_ctrl1": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794061 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1793977,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-001-router/r12_blend_ctrl0": {
+      "B": {
+        "band": [
+          0.4744,
+          0.5432
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794064 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.4788,
+          0.5388
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4893,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": 1793978,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.4788,
+          0.5388
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4961,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-001-router/r12_phase_ctrl0": {
+      "B": {
+        "band": [
+          0.8167,
+          0.8767
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794066 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.8167,
+          0.8767
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.8604,
+        "n_shots": 2048,
+        "s_measured": 0.00766,
+        "job_id": 1793979,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.8167,
+          0.8767
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.8491,
+        "n_shots": 2048,
+        "s_measured": 0.00791,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-001-router/r14_basis_10": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794069 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1793980,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-001-router/r14_blend_00": {
+      "B": {
+        "band": [
+          0.4842,
+          0.5529
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794071 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.4886,
+          0.5486
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4971,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": 1793981,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.4886,
+          0.5486
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.5039,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-001-router/r14_blend_01": {
+      "B": {
+        "band": [
+          0.4637,
+          0.5324
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794073 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.468,
+          0.528
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4971,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": 1793982,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.468,
+          0.528
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4961,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-001-router/r14_blend_10": {
+      "B": {
+        "band": [
+          0.4793,
+          0.548
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794076 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.4837,
+          0.5437
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4863,
+        "n_shots": 2048,
+        "s_measured": 0.01104,
+        "job_id": 1793983,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.4837,
+          0.5437
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4961,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-001-router/r14_blend_11": {
+      "B": {
+        "band": [
+          0.4774,
+          0.5461
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794078 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.4817,
+          0.5417
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4961,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": 1793984,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.4817,
+          0.5417
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4961,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-001-router/r14_phase_11": {
+      "B": {
+        "band": [
+          0.8264,
+          0.8864
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794080 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.8264,
+          0.8864
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.8594,
+        "n_shots": 2048,
+        "s_measured": 0.00768,
+        "job_id": 1793985,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.8264,
+          0.8864
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.8491,
+        "n_shots": 2048,
+        "s_measured": 0.00791,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-002-computer/qc_blend": {
+      "B": {
+        "band": [
+          0.4471,
+          0.5158
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794083 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.4514,
+          0.5114
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4917,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": 1793986,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.4514,
+          0.5114
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4961,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-002-computer/qc_blend_twice": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794084 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1793987,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-002-computer/qc_entangled_pair": {
+      "B": {
+        "band": [
+          0.4793,
+          0.548
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794085 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.4837,
+          0.5437
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.5034,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": 1793988,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.4837,
+          0.5437
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.499,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-002-computer/qc_grover_00": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794086 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1793989,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-002-computer/qc_grover_01": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794087 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1793990,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-002-computer/qc_grover_10": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794088 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1793991,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-002-computer/qc_grover_11": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794089 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1793992,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-002-computer/qc_nand_00": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794090 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1793993,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-002-computer/qc_nand_01": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794091 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1793994,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-002-computer/qc_nand_10": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794092 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1793995,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-002-computer/qc_nand_11": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794093 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1793996,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-002-computer/qc_x_from_ht": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794094 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1793997,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-003-ecu/ecu_query_000": {
+      "B": {
+        "band": [
+          0.9221,
+          0.9821
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794095 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9221,
+          0.9821
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9473,
+        "n_shots": 2048,
+        "s_measured": 0.00494,
+        "job_id": 1794004,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9221,
+          0.9821
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9458,
+        "n_shots": 2048,
+        "s_measured": 0.005,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-003-ecu/ecu_query_001": {
+      "B": {
+        "band": [
+          0.9114,
+          0.9714
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794097 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9114,
+          0.9714
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9443,
+        "n_shots": 2048,
+        "s_measured": 0.00507,
+        "job_id": 1794005,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9114,
+          0.9714
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9443,
+        "n_shots": 2048,
+        "s_measured": 0.00507,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-003-ecu/ecu_query_010": {
+      "B": {
+        "band": [
+          0.9085,
+          0.9685
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794098 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9085,
+          0.9685
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9434,
+        "n_shots": 2048,
+        "s_measured": 0.00511,
+        "job_id": 1794008,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9085,
+          0.9685
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9512,
+        "n_shots": 2048,
+        "s_measured": 0.00476,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-003-ecu/ecu_query_011": {
+      "B": {
+        "band": [
+          0.9007,
+          0.9607
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794099 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9007,
+          0.9607
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9429,
+        "n_shots": 2048,
+        "s_measured": 0.00513,
+        "job_id": 1794012,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9007,
+          0.9607
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9434,
+        "n_shots": 2048,
+        "s_measured": 0.00511,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-003-ecu/ecu_query_100": {
+      "B": {
+        "band": [
+          0.93,
+          0.99
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794100 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.93,
+          0.99
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9429,
+        "n_shots": 2048,
+        "s_measured": 0.00513,
+        "job_id": 1794013,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.93,
+          0.99
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9507,
+        "n_shots": 2048,
+        "s_measured": 0.00478,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-003-ecu/ecu_query_101": {
+      "B": {
+        "band": [
+          0.9173,
+          0.9773
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794101 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9173,
+          0.9773
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9438,
+        "n_shots": 2048,
+        "s_measured": 0.00509,
+        "job_id": 1794015,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9173,
+          0.9773
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9448,
+        "n_shots": 2048,
+        "s_measured": 0.00505,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-003-ecu/ecu_query_110": {
+      "B": {
+        "band": [
+          0.9182,
+          0.9782
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794102 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9182,
+          0.9782
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9536,
+        "n_shots": 2048,
+        "s_measured": 0.00465,
+        "job_id": 1794016,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9182,
+          0.9782
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9468,
+        "n_shots": 2048,
+        "s_measured": 0.00496,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-003-ecu/ecu_query_111": {
+      "B": {
+        "band": [
+          0.9231,
+          0.9831
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794103 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9231,
+          0.9831
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9463,
+        "n_shots": 2048,
+        "s_measured": 0.00498,
+        "job_id": 1794017,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9231,
+          0.9831
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9424,
+        "n_shots": 2048,
+        "s_measured": 0.00515,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-004-mechatronic/mech_gear_1": {
+      "B": {
+        "band": [
+          0.9095,
+          0.9695
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794104 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9095,
+          0.9695
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9487,
+        "n_shots": 2048,
+        "s_measured": 0.00487,
+        "job_id": 1794018,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9095,
+          0.9695
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9478,
+        "n_shots": 2048,
+        "s_measured": 0.00492,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-004-mechatronic/mech_gear_2": {
+      "B": {
+        "band": [
+          0.9153,
+          0.9753
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794106 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9153,
+          0.9753
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9487,
+        "n_shots": 2048,
+        "s_measured": 0.00487,
+        "job_id": 1794019,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9153,
+          0.9753
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9458,
+        "n_shots": 2048,
+        "s_measured": 0.005,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-004-mechatronic/mech_gear_3": {
+      "B": {
+        "band": [
+          0.9192,
+          0.9792
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794107 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9192,
+          0.9792
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9463,
+        "n_shots": 2048,
+        "s_measured": 0.00498,
+        "job_id": 1794020,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9192,
+          0.9792
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9478,
+        "n_shots": 2048,
+        "s_measured": 0.00492,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-004-mechatronic/mech_gear_4": {
+      "B": {
+        "band": [
+          0.9153,
+          0.9753
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794108 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9153,
+          0.9753
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9429,
+        "n_shots": 2048,
+        "s_measured": 0.00513,
+        "job_id": 1794021,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9153,
+          0.9753
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9487,
+        "n_shots": 2048,
+        "s_measured": 0.00487,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-004-mechatronic/mech_gear_5": {
+      "B": {
+        "band": [
+          0.9163,
+          0.9763
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794109 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9163,
+          0.9763
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9512,
+        "n_shots": 2048,
+        "s_measured": 0.00476,
+        "job_id": 1794023,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9163,
+          0.9763
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9507,
+        "n_shots": 2048,
+        "s_measured": 0.00478,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-004-mechatronic/mech_gear_6": {
+      "B": {
+        "band": [
+          0.9016,
+          0.9616
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794110 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9016,
+          0.9616
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9434,
+        "n_shots": 2048,
+        "s_measured": 0.00511,
+        "job_id": 1794024,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9016,
+          0.9616
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9443,
+        "n_shots": 2048,
+        "s_measured": 0.00507,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-004-mechatronic/mech_gear_7": {
+      "B": {
+        "band": [
+          0.9251,
+          0.9851
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794111 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9251,
+          0.9851
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9453,
+        "n_shots": 2048,
+        "s_measured": 0.00502,
+        "job_id": 1794025,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9251,
+          0.9851
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9409,
+        "n_shots": 2048,
+        "s_measured": 0.00521,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-004-mechatronic/mech_gear_8": {
+      "B": {
+        "band": [
+          0.9182,
+          0.9782
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794112 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.9182,
+          0.9782
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9385,
+        "n_shots": 2048,
+        "s_measured": 0.00531,
+        "job_id": 1794026,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.9182,
+          0.9782
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.9385,
+        "n_shots": 2048,
+        "s_measured": 0.00531,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-005-phone/pair_aX_bX_eveNone": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794113 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1794027,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-005-phone/pair_aX_bX_eveX": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794114 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1794028,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-005-phone/pair_aX_bX_eveZ": {
+      "B": {
+        "band": [
+          0.4646,
+          0.5334
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794115 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.469,
+          0.529
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.5137,
+        "n_shots": 2048,
+        "s_measured": 0.01104,
+        "job_id": 1794029,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.469,
+          0.529
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.5039,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-005-phone/pair_aX_bZ_eveNone": {
+      "B": {
+        "band": [
+          0.4744,
+          0.5432
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794116 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.4788,
+          0.5388
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.5098,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": 1794030,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.4788,
+          0.5388
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4756,
+        "n_shots": 2048,
+        "s_measured": 0.01104,
+        "job_id": null,
+        "verdict": "PARTIAL"
+      }
+    },
+    "run-005-phone/pair_aX_bZ_eveX": {
+      "B": {
+        "band": [
+          0.4734,
+          0.5422
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794117 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.4778,
+          0.5378
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.5005,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": 1794031,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.4778,
+          0.5378
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4956,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-005-phone/pair_aX_bZ_eveZ": {
+      "B": {
+        "band": [
+          0.4686,
+          0.5373
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794118 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.4729,
+          0.5329
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.5078,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": 1794032,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.4729,
+          0.5329
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4756,
+        "n_shots": 2048,
+        "s_measured": 0.01104,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-005-phone/pair_aZ_bX_eveNone": {
+      "B": {
+        "band": [
+          0.4588,
+          0.5275
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794119 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.4632,
+          0.5232
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4961,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": 1794035,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.4632,
+          0.5232
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4756,
+        "n_shots": 2048,
+        "s_measured": 0.01104,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-005-phone/pair_aZ_bX_eveX": {
+      "B": {
+        "band": [
+          0.4686,
+          0.5373
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794120 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.4729,
+          0.5329
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4941,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": 1794039,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.4729,
+          0.5329
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.5015,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-005-phone/pair_aZ_bX_eveZ": {
+      "B": {
+        "band": [
+          0.4774,
+          0.5461
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794121 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.4817,
+          0.5417
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.5,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": 1794042,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.4817,
+          0.5417
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.4956,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-005-phone/pair_aZ_bZ_eveNone": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794122 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1794046,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-005-phone/pair_aZ_bZ_eveX": {
+      "B": {
+        "band": [
+          0.4774,
+          0.5461
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794123 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.4817,
+          0.5417
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.5137,
+        "n_shots": 2048,
+        "s_measured": 0.01104,
+        "job_id": 1794049,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.4817,
+          0.5417
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.5039,
+        "n_shots": 2048,
+        "s_measured": 0.01105,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-005-phone/pair_aZ_bZ_eveZ": {
+      "B": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794124 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": 1794052,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.97,
+          1.0
+        ],
+        "shots_sealed": 2048,
+        "measured": 1.0,
+        "n_shots": 2048,
+        "s_measured": 0.0,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "run-006-headphones/hp_chooser": {
+      "B": {
+        "band": [
+          0.0,
+          0.04
+        ],
+        "shots_sealed": 1024,
+        "verdict": "UNTESTABLE AS STATED",
+        "cause": "job 1794125 failed on the Ry emulator; the backend could not execute the circuit as frozen (Section 1.5(c); the seal's executability note names the gateset gap: T listed, Tdag not). Platform error detail: none exposed -- the results lookup returns an empty list (sampled on the column's failed jobs): Retrieving results for job with ID '1794059'...\n[]"
+      },
+      "C": {
+        "band": [
+          0.0,
+          0.04
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.0077,
+        "n_shots": 2048,
+        "s_measured": 0.01096,
+        "job_id": 1794056,
+        "verdict": "CONFIRMED"
+      },
+      "D": {
+        "band": [
+          0.0,
+          0.04
+        ],
+        "shots_sealed": 2048,
+        "measured": 0.0126,
+        "n_shots": 2048,
+        "s_measured": 0.00593,
+        "job_id": null,
+        "verdict": "CONFIRMED"
+      }
+    }
+  }
+}
