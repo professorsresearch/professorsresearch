@@ -28,4 +28,4 @@ and (b) as a timestamped filing in a second, independent
 timestamped archive (a cloud drive updates folder), with a mirror
 on a house server. Neither venue alone is the commitment; the pair is.
 
-Filed by Berserk Collects, 2026-12-05.
+Filed by professorsresearch, 2026-12-05.
