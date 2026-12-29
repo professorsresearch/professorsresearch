@@ -1,6 +1,6 @@
 # House Rig flight packet: 2026-12-05
 
-This folder is the public flight packet for the House Rig forecast calibration test we ran on 2026-12-05, part of the Proof Mission at Berserk Collects. The packet holds the sealed predictions, the scores, the results report, the governing pre-registration, and the code that built and scored the flight, so anyone can check the verdicts against the record.
+This folder is the public flight packet for the House Rig forecast calibration test we ran on 2026-12-05, part of the Proof Mission at professorsresearch. The packet holds the sealed predictions, the scores, the results report, the governing pre-registration, and the code that built and scored the flight, so anyone can check the verdicts against the record.
 
 ## Contents
 

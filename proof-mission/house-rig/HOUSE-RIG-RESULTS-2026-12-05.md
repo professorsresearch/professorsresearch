@@ -166,7 +166,7 @@ pre-registration prints as exclusions, never as counts for or against.
 
 ## ADDENDUM, 2026-12-05 (appended after filing, under the seal-wording rule)
 
-**Authority:** the seal-wording rule adopted 2026-12-05 (ADOPTED AS DRAFTED). This addendum is appended by Berserk Collects and rewrites nothing above it. It does three things: (1) enters the rule's §4 "How to read these scores" block, quoted in full, which the rule requires to stand before the score table, entered here by addendum and stated to govern the reading of every table above; (2) records the deviation-cell GAP disposition; (3) records the one wording clarification the verification found.
+**Authority:** the seal-wording rule adopted 2026-12-05 (ADOPTED AS DRAFTED). This addendum is appended by professorsresearch and rewrites nothing above it. It does three things: (1) enters the rule's §4 "How to read these scores" block, quoted in full, which the rule requires to stand before the score table, entered here by addendum and stated to govern the reading of every table above; (2) records the deviation-cell GAP disposition; (3) records the one wording clarification the verification found.
 
 ### (1) How to read these scores (rule §4, verbatim; governs every score in this file)
 
@@ -191,4 +191,4 @@ pre-registration prints as exclusions, never as counts for or against.
 
 Verification of this file against the rule's §2(b) found **no forbidden term applied to this flight's bands**: no band is called a "confidence interval," a "95% band," or a "prediction interval" anywhere in this file, no probability is attached to band membership, and the word "coverage" is not used for the bands. One sentence is clarified so no reader merges the two distinct objects the ruling separates: in the campaign-verdicts section, the column-D PARTIAL cell (`run-005-phone/pair_aX_bZ_eveNone`) is explained with the sentence *"its 95% interval [0.4540, 0.4972] overlaps the band, so PARTIAL."* Under the ruling, that phrase is read as: **the measured value's normal-approximation interval, m ± 1.96s, under the pre-registration's sealed decision rule** : an interval belonging to the measurement, not to the band, and not a coverage claim about any band. The sentence's verdict (PARTIAL) is unchanged.
 
-Berserk Collects, 2026-12-05
+professorsresearch, 2026-12-05
